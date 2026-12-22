@@ -588,14 +588,14 @@
     <header class="cs-header">
         <span class="cs-type">Field Report — StrictLock Lint Rules</span>
         <h1>AI agents can write tests that always pass. I built lint rules to catch them, then checked them against ten real projects.</h1>
-        <p class="subtitle"><strong>TL;DR:</strong> I ran two ESLint rules that catch tests which can't fail over 1,685 test files from ten public projects, and checked all 77 hits by hand. The first rule was right 22 of 23 times and found six real broken tests in zod, Hono and Docusaurus. Hono has already fixed theirs. The second rule was wrong 34 of 54 times, always in tests that already check something, so I'm fixing it before either rule becomes an error.</p>
+        <p class="subtitle"><strong>TL;DR:</strong> I ran two ESLint rules that catch tests which can't fail over 1,685 test files from ten public projects, reviewed all 77 hits, and double-checked the six real defects. The first rule was right 22 of 23 times and found six real broken tests in zod, Hono and Docusaurus. Hono has already fixed theirs. The second rule was wrong 34 of 54 times, always in tests that already check something, so I'm fixing it before either rule becomes an error.</p>
         <p class="cs-dates">First published: 2026-12-22. The rules ship in <a href="https://github.com/TDM-Technologies/strictlock">StrictLock</a> as <a href="https://www.npmjs.com/package/eslint-plugin-strictlock">eslint-plugin-strictlock</a>.</p>
     </header>
 
     <section class="cs-container">
         <div class="cs-main">
 
-            <p>I wrote two ESLint rules that catch tests which can't fail. Before turning them from warnings into errors, I wanted to know how often they're wrong. So I ran them over the test files of ten public projects and checked every hit by hand.</p>
+            <p>I wrote two ESLint rules that catch tests which can't fail. Before turning them from warnings into errors, I wanted to know how often they're wrong. So I ran them over the test files of ten public projects, reviewed all 77 hits, and double-checked the six real defects.</p>
 
             <h2>What the rules check</h2>
 
