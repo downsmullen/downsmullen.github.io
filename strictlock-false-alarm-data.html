@@ -7,17 +7,17 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <title>Two Lint Rules for Weak Tests, Checked on Ten Public Projects | Tim Downs Mullen</title>
+    <title>Catching Tests That Always Pass: Lint Rules Checked on Ten Real Projects | Tim Downs Mullen</title>
     <link rel="canonical" href="https://downsmullen.com/strictlock-false-alarm-data.html">
-    <meta name="description" content="Two ESLint rules for tests that can't fail, run over ten public projects with all 77 hits checked: one was right 22 times out of 23, the other wrong 34 times out of 54.">
+    <meta name="description" content="AI agents can write tests that always pass. Two ESLint rules to catch them, checked against 1,685 test files from ten public projects: one was right 22 of 23 times, the other wrong 34 of 54.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://downsmullen.com/strictlock-false-alarm-data.html">
-    <meta property="og:title" content="Two Lint Rules for Weak Tests, Checked on Ten Public Projects | Tim Downs Mullen">
-    <meta property="og:description" content="Two ESLint rules for tests that can't fail, run over ten public projects with all 77 hits checked: one was right 22 times out of 23, the other wrong 34 times out of 54.">
+    <meta property="og:title" content="Catching Tests That Always Pass: Lint Rules Checked on Ten Real Projects | Tim Downs Mullen">
+    <meta property="og:description" content="AI agents can write tests that always pass. Two ESLint rules to catch them, checked against 1,685 test files from ten public projects: one was right 22 of 23 times, the other wrong 34 of 54.">
     <meta property="og:image" content="https://downsmullen.com/TDM.Monogram.webp">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Two Lint Rules for Weak Tests, Checked on Ten Public Projects | Tim Downs Mullen">
-    <meta name="twitter:description" content="Two ESLint rules for tests that can't fail, run over ten public projects with all 77 hits checked: one was right 22 times out of 23, the other wrong 34 times out of 54.">
+    <meta name="twitter:title" content="Catching Tests That Always Pass: Lint Rules Checked on Ten Real Projects | Tim Downs Mullen">
+    <meta name="twitter:description" content="AI agents can write tests that always pass. Two ESLint rules to catch them, checked against 1,685 test files from ten public projects: one was right 22 of 23 times, the other wrong 34 of 54.">
     <meta name="twitter:image" content="https://downsmullen.com/TDM.Monogram.webp">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
     <style>
@@ -542,8 +542,8 @@
         {
           "@type": "Article",
           "@id": "https://downsmullen.com/strictlock-false-alarm-data.html#article",
-          "headline": "I ran two lint rules for weak tests over ten public projects. One was right 96% of the time. The other was wrong 63% of the time.",
-          "description": "Two ESLint rules for tests that can't fail, run over ten public projects with all 77 hits checked: one was right 22 times out of 23, the other wrong 34 times out of 54.",
+          "headline": "AI agents can write tests that always pass. I built lint rules to catch them, then checked them against ten real projects.",
+          "description": "AI agents can write tests that always pass. Two ESLint rules to catch them, checked against 1,685 test files from ten public projects: one was right 22 of 23 times, the other wrong 34 of 54.",
           "author": {
             "@id": "https://downsmullen.com/#person"
           },
@@ -587,8 +587,8 @@
 
     <header class="cs-header">
         <span class="cs-type">Field Report — StrictLock Lint Rules</span>
-        <h1>I ran two lint rules for weak tests over ten public projects. One was right 96% of the time. The other was wrong 63% of the time.</h1>
-        <p class="subtitle">Short version: one rule is nearly ready. The other isn't, and I know why.</p>
+        <h1>AI agents can write tests that always pass. I built lint rules to catch them, then checked them against ten real projects.</h1>
+        <p class="subtitle"><strong>TL;DR:</strong> I ran two ESLint rules that catch tests which can't fail over 1,685 test files from ten public projects, and checked all 77 hits by hand. The first rule was right 22 of 23 times and found six real broken tests in zod, Hono and Docusaurus. Hono has already fixed theirs. The second rule was wrong 34 of 54 times, always in tests that already check something, so I'm fixing it before either rule becomes an error.</p>
         <p class="cs-dates">First published: 2026-12-22. The rules ship in <a href="https://github.com/TDM-Technologies/strictlock">StrictLock</a> as <a href="https://www.npmjs.com/package/eslint-plugin-strictlock">eslint-plugin-strictlock</a>.</p>
     </header>
 
