@@ -588,7 +588,7 @@
     <header class="cs-header">
         <span class="cs-type">Field Report — StrictLock Lint Rules</span>
         <h1>AI agents can write tests that always pass. I built lint rules to catch them, then checked them against ten real projects.</h1>
-        <p class="subtitle"><strong>TL;DR:</strong> I ran two ESLint rules that catch tests which can't fail over 1,685 test files from ten public projects. Claude labeled all 77 hits, and a second, separate Claude pass double-checked them. The first rule was right 22 of 23 times and found six real broken tests in zod, Hono and Docusaurus. The second rule was wrong 34 of 54 times, always in tests that already check something, so I'm fixing it before either rule becomes an error.</p>
+        <p class="subtitle"><strong>TL;DR:</strong> I ran two ESLint rules that catch tests which can't fail over 1,685 test files from ten public projects. Claude labeled all 77 hits, and a second, separate Claude pass double-checked them. The first rule was right 22 of 23 times and found six checks that can never fail in zod, Hono and Docusaurus. The second rule was wrong 34 of 54 times, always in tests that already check something, so I'm fixing it before either rule becomes an error.</p>
         <p class="cs-dates">First published: 2026-12-22. The rules ship in <a href="https://github.com/TDM-Technologies/strictlock">StrictLock</a> as <a href="https://www.npmjs.com/package/eslint-plugin-strictlock">eslint-plugin-strictlock</a>.</p>
     </header>
 
@@ -639,7 +639,7 @@
 
             <h2>The rule that worked</h2>
 
-            <p>Six of the 23 hits were tests that pass no matter what the code does. Five compare a value with itself, like <code>expect(val).toEqual(val)</code> right after computing <code>val</code>. One checks a list that nothing can ever add to.</p>
+            <p>Six of the 23 hits were checks that can never fail. Five compare a value with itself, like <code>expect(val).toEqual(val)</code> right after computing <code>val</code>. One checks a list that nothing can ever add to.</p>
 
             <p>Sixteen more were deliberate: placeholder tests, and type-level tests where the TypeScript compiler is the check. Those are the cost of turning the rule into an error. Each one would need a short justification comment.</p>
 
