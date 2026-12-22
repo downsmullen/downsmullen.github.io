@@ -23,6 +23,7 @@ firms evaluating the fixed-fee AI + HIPAA readiness assessment.
 | `agile-without-the-words.html` | Practitioner essay — what survived on a certified program, and the test that sorts practice from ritual |
 | `ai-client-data-practices.html` | Plain-English guide — where client data goes when staff use AI |
 | `externalized-memory.html` | Field report — externalized memory for stateless AI agents (shipped as a StrictLock module) |
+| `strictlock-false-alarm-data.html` | Field report — two StrictLock ESLint rules for weak tests, checked on ten public projects |
 | `plan-gate.html` | Field report — fail-closed AI agent governance (plan-gate / StrictLock) |
 | `multi-agent-handoff-protocol.html` | Field report — what breaks when two agents share state |
 | `case-study-transamerica.html` | Enterprise case study — Transamerica 'One Desktop' |
