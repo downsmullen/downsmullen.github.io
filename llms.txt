@@ -13,6 +13,7 @@
 
 ## Field reports and guides
 
+- [Catching Tests That Always Pass](https://downsmullen.com/strictlock-false-alarm-data.html): Two ESLint rules to catch tests that always pass, checked against 1,685 test files from ten public projects.
 - [AI in DO-178C Development](https://downsmullen.com/ai-do178c-audit-trail.html): How to bring AI into a DO-178C program under the rules you already follow.
 - [Build a Gate It Can't Work Around](https://downsmullen.com/plan-gate.html): A deny-by-default gate that makes AI agents fail closed and logs every decision.
 - [Tamper-Evident Audit Logs for AI Agents](https://downsmullen.com/authorizations-record.html): A hash-chained record of every allow and deny, and the exploit reviewers found in it.
