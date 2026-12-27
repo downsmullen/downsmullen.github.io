@@ -1,0 +1,30 @@
+# Tim Downs Mullen
+
+> Tim Downs Mullen is an engineering leader in Cedar Rapids, Iowa, with 25 years in software, 21 in regulated industries and 15 in aerospace, including DO-178B/C avionics at Rockwell Collins and Collins Aerospace. He runs TDM Technologies and HIPAAPath (HIPAA compliance for solo and small healthcare practices).
+
+## Main pages
+
+- [Home](https://downsmullen.com/): Accountable systems for people who can't afford a mistake; consulting capabilities and technical matrix.
+- [About](https://downsmullen.com/about.html): The path from certified avionics to checking AI-era work.
+- [Career](https://downsmullen.com/hiring.html): For hiring managers and recruiters: roles that fit, sourced proof points, and how to request a résumé.
+- [Company & Credentials](https://downsmullen.com/company.html): Who runs TDM Technologies LLC and HIPAAPath, with outbound proof.
+- [AI + HIPAA Readiness Assessment](https://downsmullen.com/ai-hipaa-readiness.html): A fixed-fee assessment for small healthcare practices, about three weeks from kickoff.
+- [Insights & Case Studies](https://downsmullen.com/insights.html): Field reports, case studies, essays, guides and slide walkthroughs.
+
+## Field reports and guides
+
+- [AI in DO-178C Development](https://downsmullen.com/ai-do178c-audit-trail.html): How to bring AI into a DO-178C program under the rules you already follow.
+- [Build a Gate It Can't Work Around](https://downsmullen.com/plan-gate.html): A deny-by-default gate that makes AI agents fail closed and logs every decision.
+- [Tamper-Evident Audit Logs for AI Agents](https://downsmullen.com/authorizations-record.html): A hash-chained record of every allow and deny, and the exploit reviewers found in it.
+- [Externalized Memory](https://downsmullen.com/externalized-memory.html): Running stateless AI agents against one on-disk state file per project.
+- [Multi-Agent Handoff Protocol](https://downsmullen.com/multi-agent-handoff-protocol.html): What breaks when two AI agents share a notepad, and the protocol that fixed it.
+- [How This Site Is Built](https://downsmullen.com/built-with-ai.html): AI builder agents, an independent AI reviewer, and a person approving every page change.
+- [Where Client Data Goes When Your Staff Use AI](https://downsmullen.com/ai-client-data-practices.html): A plain-English guide for practice and firm owners.
+
+## Leadership, case study and presentations
+
+- [Six Practices That Survived a Certified Avionics Program](https://downsmullen.com/agile-without-the-words.html): Agile practices that work without the word "Agile."
+- [The 5 C's Framework](https://downsmullen.com/5c-framework.html): A model for engineering team dynamics: Connect, Count, Capable, Courage and Choice.
+- [Implementing the 5 C's](https://downsmullen.com/5c-presentation.html): A briefing deck on rolling out the framework in high-compliance environments.
+- [Transamerica One Desktop Case Study](https://downsmullen.com/case-study-transamerica.html): Moving customer service reps from seven legacy systems onto one front end.
+- [Professional Overview](https://downsmullen.com/presentation.html): A five-minute interview walkthrough.
